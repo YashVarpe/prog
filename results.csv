@@ -1,0 +1,7 @@
+nodes,rts_cts,throughput_mbps,avg_delay_ms,generated_pkts,successful_pkts
+1,False,1.6384,0.165935,200,200
+5,False,8.192,0.73103,1000,1000
+10,False,16.367616,1.6179324324324325,1999,1998
+1,True,1.6384,0.13152,200,200
+5,True,0.28672,0.1254,1000,35
+10,True,0.57344,0.1407,2000,70
